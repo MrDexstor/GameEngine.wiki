@@ -15,10 +15,8 @@ Clone this repository into your IDE and try to build it with Gradle:
 
     Open the terminal in your IDE or using the operating system interface and run the command:
     * For Unix-like: 
-```bash
-$ gradle build
-```
+
+`$ gradle build`
+
     * For Windows:
-```bash
-$ ./gradlew build
-```
+`$ ./gradlew build`
