@@ -4,4 +4,4 @@ GameEngine is a mod that will allow you to indulge your most unusual fantasies a
 
 
 
-* First steps
+* [First Steps](https://github.com/MrDexstor/GameEngine/wiki/First-Steps)
